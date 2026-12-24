@@ -27,8 +27,7 @@ The site is shared as a public URL with prospective clients. A one-page, respons
 - The repository README describes this project as a personal website and professional portfolio for Juanito Manaday.
 - The repository has no existing site, build setup, or deployment configuration. `src/data/jobs.json` contains empty objects, not usable career history.
 - The public `JM-AI-OS` repository is an available work sample. Its README describes a lightweight, static operations command center built with HTML, CSS, and JavaScript.
-- Cloudflare Pages is the selected free host. No custom domain is owned or configured; use a `pages.dev` URL.
-- A separate Pages project should be created rather than modifying the existing `uno-meir-sigea` project, which is not confirmed as this site's deployment.
+- Cloudflare Pages is the selected free host. The live URL is `https://juanito-manaday.pages.dev`; no custom domain is configured.
 - Contact details, professional bio, employment history, additional projects, and social links beyond the public GitHub profile are undecided. Do not invent them or publish private account details.
 
 ## Brand Commitments
