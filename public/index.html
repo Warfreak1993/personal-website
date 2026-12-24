@@ -1,0 +1,251 @@
+<!--
+THESIS: Let one real project explain the work; refuse the inflated grid of unsupported portfolio claims.
+OWN-WORLD: White drafting sheet, graphite type, cobalt routes, vermilion revision marks, measured rules, and labeled system diagrams.
+STORY: Meet Juanito, inspect one public build, follow its documented data flow, then reach his public GitHub profile.
+FIRST VIEWPORT: A ruled masthead sits above a split sheet; the name and two actions lead on the left while a large data-flow drawing fills the right.
+FORM: Technical project folio, candidate 4 of seven grounded directions, with clean work plates and context on their threshold bands; seed f1665750.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f3f5f3">
+    <meta
+      name="description"
+      content="The personal portfolio of Juanito Manaday: selected public work, documented systems, and source links."
+    >
+    <title>Juanito Manaday — Portfolio</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="Juanito Manaday, home">
+        <span class="wordmark__seal" aria-hidden="true">JM</span>
+        <span class="wordmark__name">Juanito Manaday</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#system">System</a>
+        <a href="#connect">Connect</a>
+      </nav>
+      <span class="masthead__note">PERSONAL PORTFOLIO</span>
+    </header>
+
+    <main id="main">
+      <section class="hero sheet-grid" id="top" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <h1 id="hero-title">Juanito<br>Manaday<span class="hero__period">.</span></h1>
+          <p class="hero__summary">
+            A client-facing home for selected work, documented systems, and the source behind them.
+          </p>
+          <div class="hero__actions">
+            <a class="action-link" href="#work">
+              Explore the project <span aria-hidden="true">↘</span>
+            </a>
+            <a
+              class="text-link"
+              href="https://github.com/Warfreak1993"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub profile <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="hero__folio">WEB / SELECTED WORK</p>
+        </div>
+
+        <figure class="system-drawing" aria-labelledby="drawing-title">
+          <figcaption class="drawing-head">
+            <span id="drawing-title">SYSTEM MAP / JM-AI-OS</span>
+            <span>DATA TO INTERFACE</span>
+          </figcaption>
+          <svg
+            class="flow-diagram"
+            viewBox="0 0 720 330"
+            role="img"
+            aria-labelledby="flow-title flow-description"
+          >
+            <title id="flow-title">JM-AI-OS documented data flow</title>
+            <desc id="flow-description">
+              JSON files feed the app.js renderer, which displays task, client, decision, and activity sections.
+            </desc>
+            <defs>
+              <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                <path d="M0 0L8 4L0 8" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+              </marker>
+            </defs>
+            <g class="diagram-lines" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path class="flow-line" d="M211 148H284" marker-end="url(#arrow)"></path>
+              <path class="flow-line flow-line--delay" d="M430 148H503" marker-end="url(#arrow)"></path>
+              <path d="M576 196V233M545 233H620M545 233V258M620 233V258"></path>
+            </g>
+            <g class="diagram-box">
+              <rect x="30" y="84" width="181" height="128"></rect>
+              <rect x="284" y="84" width="146" height="128"></rect>
+              <rect x="503" y="84" width="187" height="128"></rect>
+              <path d="M45 115H196M299 115H415M518 115H675"></path>
+            </g>
+            <g class="diagram-ink">
+              <text class="diagram-kicker" x="48" y="105">SOURCE / 01</text>
+              <text class="diagram-title" x="48" y="148">JSON files</text>
+              <text class="diagram-note" x="48" y="176">tasks · clients · history</text>
+              <text class="diagram-kicker" x="302" y="105">RENDER / 02</text>
+              <text class="diagram-title" x="302" y="151">app.js</text>
+              <text class="diagram-note" x="302" y="178">reads and renders</text>
+              <text class="diagram-kicker" x="521" y="105">OUTPUT / 03</text>
+              <text class="diagram-title" x="521" y="148">Interface</text>
+              <text class="diagram-note" x="521" y="176">live sections</text>
+              <text class="diagram-leaf" x="514" y="286">TASKS</text>
+              <text class="diagram-leaf" x="601" y="286">CLIENTS</text>
+              <text class="diagram-coordinate" x="30" y="314">FIG. A / DOCUMENTED PROJECT FLOW</text>
+              <text class="diagram-coordinate" x="584" y="314">JM-AI-OS</text>
+            </g>
+            <g class="diagram-accent" fill="currentColor">
+              <circle cx="211" cy="148" r="4"></circle>
+              <circle cx="430" cy="148" r="4"></circle>
+              <circle cx="545" cy="258" r="3"></circle>
+              <circle cx="620" cy="258" r="3"></circle>
+            </g>
+          </svg>
+          <ol class="mobile-flow" aria-label="JM-AI-OS data flow">
+            <li>
+              <span class="mobile-flow__stage">Source</span>
+              <strong>JSON files</strong>
+              <span class="mobile-flow__detail">Tasks, clients, and history</span>
+            </li>
+            <li>
+              <span class="mobile-flow__stage">Render</span>
+              <strong>app.js</strong>
+              <span class="mobile-flow__detail">Reads and renders the data</span>
+            </li>
+            <li>
+              <span class="mobile-flow__stage">Output</span>
+              <strong>Project interface</strong>
+              <span class="mobile-flow__detail">Tasks, clients, decisions, and activity</span>
+            </li>
+          </ol>
+          <p class="drawing-caption">A project map, not a product screenshot. Flow transcribed from the public project README.</p>
+        </figure>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-rail">
+          <span>WORK / PUBLIC PROJECT</span>
+          <span class="rail-line" aria-hidden="true"></span>
+          <span>01</span>
+        </div>
+        <div class="work-intro">
+          <div>
+            <h2 id="work-title">JM-AI-OS</h2>
+            <p class="work-intro__label">Operations command center</p>
+          </div>
+          <a
+            class="source-link"
+            href="https://github.com/Warfreak1993/JM-AI-OS"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open public source <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="work-sheet">
+          <p class="work-sheet__summary">
+            A lightweight, static workspace for organizing tasks, client overview, decisions, and activity.
+            Its public README describes a zero-dependency app with no build step.
+          </p>
+          <div class="feature-register" aria-label="Documented project sections">
+            <div class="feature-row">
+              <span class="feature-row__index">A</span>
+              <h3>Task manager</h3>
+              <p>Search, sort, filter, and inline-edit tasks.</p>
+            </div>
+            <div class="feature-row">
+              <span class="feature-row__index">B</span>
+              <h3>Client overview</h3>
+              <p>Client entries are built from JSON data.</p>
+            </div>
+            <div class="feature-row">
+              <span class="feature-row__index">C</span>
+              <h3>Decision log</h3>
+              <p>Decisions are recorded with approval status.</p>
+            </div>
+            <div class="feature-row">
+              <span class="feature-row__index">D</span>
+              <h3>Activity feed</h3>
+              <p>A timeline rendered from project history.</p>
+            </div>
+          </div>
+          <dl class="project-specs">
+            <div>
+              <dt>FORMAT</dt>
+              <dd>Static web app</dd>
+            </div>
+            <div>
+              <dt>STACK</dt>
+              <dd>HTML / CSS / JavaScript</dd>
+            </div>
+            <div>
+              <dt>DATA</dt>
+              <dd>JSON files</dd>
+            </div>
+            <div>
+              <dt>BUILD</dt>
+              <dd>None required</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="system-section" id="system" aria-labelledby="system-title">
+        <div class="section-rail">
+          <span>METHOD / PROJECT NOTES</span>
+          <span class="rail-line" aria-hidden="true"></span>
+          <span>02</span>
+        </div>
+        <div class="system-content">
+          <h2 id="system-title">Simple to inspect.<br>Easy to move.</h2>
+          <div class="system-content__notes">
+            <p>
+              JM-AI-OS keeps its records in JSON and renders them in a static HTML, CSS, and JavaScript app.
+              The project README documents a portable folder that runs without a build step or external dependencies.
+            </p>
+            <a
+              class="text-link"
+              href="https://github.com/Warfreak1993/JM-AI-OS/blob/main/README.md"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the project notes <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="connect" aria-labelledby="contact-title">
+        <div class="contact-section__mark" aria-hidden="true">JM</div>
+        <div class="contact-section__copy">
+          <h2 id="contact-title">Continue the conversation.</h2>
+          <p>For more context or to connect, visit Juanito's public GitHub profile.</p>
+        </div>
+        <a
+          class="action-link action-link--light"
+          href="https://github.com/Warfreak1993"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit GitHub profile <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Juanito Manaday</span>
+      <span>Personal portfolio / Public work linked at source</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
